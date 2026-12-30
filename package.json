@@ -1,6 +1,6 @@
 {
-  "name": "@amittksharma/license-compliance-gate",
-  "version": "1.0.0",
+  "name": "license-compliance-gate",
+  "version": "0.1.0",
   "description": "SBOM/license compliance gate for Node projects — scans dependencies with license-checker, normalizes and diffs them with foss-notices-viewer, and enforces a configurable license policy in CI.",
   "keywords": [
     "license",

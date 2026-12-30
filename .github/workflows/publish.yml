@@ -5,7 +5,7 @@
 # Manual runs: Actions tab -> "Publish" -> Run workflow (uses the selected ref).
 #
 # One-time setup: add an npm automation/granular token with publish rights for the
-# @amittksharma scope as the repo secret NPM_TOKEN (Settings -> Secrets -> Actions).
+# license-compliance-gate package as the repo secret NPM_TOKEN (Settings -> Secrets -> Actions).
 # `id-token: write` lets npm attach the provenance attestation requested by .npmrc.
 name: Publish
 
